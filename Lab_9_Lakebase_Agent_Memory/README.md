@@ -30,7 +30,7 @@ A production agent needs three stores with **different semantics** — this lab 
 |----------|-------------|--------------|
 | [`01_lakebase_agent_memory.ipynb`](01_lakebase_agent_memory.ipynb) | Provision Lakebase, create the memory schema, seed operational + durable memory from the Aircraft Digital Twin, and link each memory back to its Neo4j source | This lab |
 
-Schema DDL: [`setup/schema.sql`](setup/schema.sql).
+Schema DDL: [`setup/schema.sql`](setup/schema.sql). The notebook loads this from the local file when run inside a repo/Databricks Repo checkout, and falls back to fetching it from GitHub if you imported just the notebook on its own — so it runs either way.
 
 ---
 
