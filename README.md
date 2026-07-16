@@ -81,6 +81,13 @@ In addition, the workshop administrators have set up a **shared Neo4j Aura insta
 
 ## Lab Structure
 
+### Cold Open: The Multi-Agent Payoff *(facilitator demo, ~15 min)*
+
+*Optional opener. The facilitator runs the finished Agent Bricks supervisor — Genie for
+analytics, Neo4j (MCP on AgentCore) for relationships, synthesized across both, with
+Genie One as the entry surface — so attendees see the payoff before they build it.*
+- [Demo Cold Open](demo_cold_open/README.md) — facilitator guide, [talk track](demo_cold_open/SCRIPT.md), and a [deterministic notebook fallback](demo_cold_open/00_cold_open_demo.ipynb)
+
 ### Phase 1: Setup & AWS AgentCore Overview
 
 *Get connected to all workshop resources and explore pre-deployed AI agent infrastructure.*
